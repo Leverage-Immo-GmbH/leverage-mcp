@@ -20,7 +20,7 @@ Setup is documented in one place, so it stays current:
 
 - Per-client setup steps: <https://api.leverageimmo.com/agent-setup/prompt.md>
 - Guide for agents: <https://api.leverageimmo.com/skill.md>
-- Product page: <https://leverage.immo/en/for-ai-agents/> (German: <https://leverage.immo/fuer-ki-agenten/>)
+- Product page: <https://leverage.immo/en/mcp/> (German: <https://leverage.immo/mcp/>)
 
 You need a Leverage account. Some capabilities depend on your plan: <https://leverage.immo/en/pricing/>.
 
